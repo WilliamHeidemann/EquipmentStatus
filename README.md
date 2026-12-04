@@ -1,3 +1,14 @@
+### Table of Contents
+- [Architecture Diagram](#architecture)
+- [How to run the solution](#how-to-run-the-solution)
+- [Important assumptions](#important-assumptions)
+- [I deliberately did not implement](#i-deliberately-did-not-implement)
+- [Future work](#future-work)
+
+# Architecture Diagram
+My solution includes the following projects:
+![Architecture](Architecture.png)
+
 # How to run the solution
 
 All commands are run from the root of the repository.
