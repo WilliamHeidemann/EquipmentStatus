@@ -12,6 +12,8 @@ foreach (var equipment in existing)
     service.Remove(equipment.Id);
 }
 
+Console.WriteLine("Database cleaned.");
+
 List<string> equipmentIds = new();
 
 for (int i = 0; i < 10; i++)
@@ -29,6 +31,8 @@ for (int i = 0; i < 100; i++)
     DateTime when = time.ShortlyAfter();
     service.SetStatus(toModify, RandomStatus(), when);
 }
+
+Console.WriteLine("Database seeded with dummy data.");
 
 Equipment CreateDummyData() => new(Guid.NewGuid().ToString(), Status.Green);
 
