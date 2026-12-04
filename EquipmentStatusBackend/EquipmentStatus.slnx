@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EquipmentStatus.API/EquipmentStatus.API.csproj" />
+  <Project Path="EquipmentStatus.CLI/EquipmentStatus.CLI.csproj" />
+  <Project Path="EquipmentStatus.Library\EquipmentStatus.Library.csproj" />
+  <Project Path="EquipmentStatus.Tests/EquipmentStatus.Tests.csproj" />
+</Solution>

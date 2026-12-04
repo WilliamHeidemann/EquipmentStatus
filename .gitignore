@@ -1,0 +1,85 @@
+# ==============================================================================
+# OS & Editor / IDE (.idea scattered across subfolders)
+# ==============================================================================
+**/.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# .NET / C# Backend
+# ==============================================================================
+**/[Bb]in/
+**/[Oo]bj/
+**/*.user
+**/*.userosscache
+**/*.sln.docstates
+**/*.suo
+**/*.userprefs
+**/*-[Bb]ackup.rdl
+**/*-[Bb]ackup ([0-9]).rdl
+**/*-[Bb]ackup ([0-9][0-9]).rdl
+*.publish.xml
+*.pubxml.user
+**/[Tt]est[Rr]esults/
+**/[Bb]enchmark[Dd]ot[Nn]et[Aa]rtifacts/
+*.nupkg
+*.snupkg
+**/[Pp]ackages/
+**/[Rr]eleases/
+.vs/
+**/[Cc]overage/
+**/*.coverage
+**/*.coveragexml
+*.pyc
+__pycache__/
+$tf/
+
+# .NET user secrets / local app settings (keep appsettings.json and appsettings.Development.json if non-secret)
+**/appsettings.*.local.json
+!**/appsettings.Development.json
+
+# ==============================================================================
+# Node.js / React / TypeScript / Next.js
+# ==============================================================================
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/dist/
+**/.turbo/
+**/.vercel/
+
+# Next.js TypeScript generated files
+**/next-env.d.ts
+
+# Build info & logs
+**/*.tsbuildinfo
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+**/.pnpm-debug.log*
+*debug.log*
+*error.log*
+
+# Local environment files (keep .env.example if tracked)
+**/.env*.local
+!**/.env.example
+
+# Testing & coverage
+**/coverage/
+**/.nyc_output/
+**/playwright-report/
+**/test-results/
