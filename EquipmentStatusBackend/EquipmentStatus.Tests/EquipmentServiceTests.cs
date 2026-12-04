@@ -102,7 +102,8 @@ public class EquipmentServiceTests
         Status[] statuses = [Status.Green, Status.Yellow, Status.Red, Status.Yellow, Status.Red, Status.Green];
         
         string id = Guid.NewGuid().ToString();
-        Equipment equipment = new Equipment(id, Status.Green);
+        Status initialStatus = Status.Green;
+        Equipment equipment = new Equipment(id, initialStatus);
         _equipmentService.Create(equipment);
         
         foreach (var status in statuses)
@@ -114,7 +115,7 @@ public class EquipmentServiceTests
         IEnumerable<Status> changes = _equipmentService.GetChanges(equipment.Id).Select(c => c.Status);
         
         // Assert
-        Assert.That(changes, Is.EquivalentTo(statuses));
+        Assert.That(changes, Is.EquivalentTo(statuses.Prepend(initialStatus)));
     }
     
     [Test]
