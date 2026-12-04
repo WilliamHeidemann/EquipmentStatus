@@ -11,7 +11,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\EquipmentStatus.Library\EquipmentStatus.Library.csproj" />
+      <ProjectReference Include="..\EquipmentStatus.Domain\EquipmentStatus.Domain.csproj" />
     </ItemGroup>
 
 </Project>
