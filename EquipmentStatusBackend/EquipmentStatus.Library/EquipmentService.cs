@@ -5,6 +5,7 @@ public interface IEquipmentService
     void Create(Equipment equipment);
     Status? GetStatus(string equipmentId);
     void SetStatus(string equipmentId, Status status);
+    void SetStatus(string equipmentId, Status status, DateTime timeStamp);
     StatusChange[] GetChanges(string equipmentId);
     Equipment[] GetEquipments();
 }
@@ -29,7 +30,9 @@ public class EquipmentService(EquipmentContext equipmentContext) : IEquipmentSer
         return equipmentContext.Equipments.FirstOrDefault(e => e.Id == equipmentId)?.Status;
     }
 
-    public void SetStatus(string equipmentId, Status status)
+    public void SetStatus(string equipmentId, Status status) => SetStatus(equipmentId, status, DateTime.UtcNow);
+    
+    public void SetStatus(string equipmentId, Status status, DateTime timeStamp)
     {
         Equipment? equipment = equipmentContext.Equipments
             .FirstOrDefault(e => e.Id == equipmentId);
@@ -45,7 +48,7 @@ public class EquipmentService(EquipmentContext equipmentContext) : IEquipmentSer
             Guid.NewGuid().ToString(),
             equipmentId,
             status,
-            DateTime.UtcNow));
+            timeStamp));
 
         equipmentContext.SaveChanges();
     }
