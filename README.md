@@ -1,15 +1,24 @@
 ### Table of Contents
+- [Declaration of AI](#declaration-of-ai)
 - [Architecture Diagram](#architecture)
 - [How to run the solution](#how-to-run-the-solution)
 - [Important assumptions](#important-assumptions)
 - [I deliberately did not implement](#i-deliberately-did-not-implement)
 - [Future work](#future-work)
 
+# Declaration of AI
+
+AI has not written any parts of the backend solution. I used an agent for research purposes along with reading official .NET documentation. The frontend webapp was built as the final piece of the puzzle and was written entirely by AI based on my feature requests and endpoints in the API. 
+
 # Architecture Diagram
 My solution includes the following projects:
 ![Architecture](Architecture.png)
 
 # How to run the solution
+
+### Clone the repo
+
+git clone https://github.com/WilliamHeidemann/EquipmentStatus.git
 
 All commands are run from the root of the repository.
 
