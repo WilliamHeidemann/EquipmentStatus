@@ -3,7 +3,6 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Use the same database location as the existing EquipmentContext.
 var databasePath = Path.Join(
     Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
     "equipment.db");
